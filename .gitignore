@@ -1,0 +1,8 @@
+# Compiled binaries & build artifacts
+*.exe
+*.o
+*.obj
+*.out
+
+# Competitive programming helper cache
+.cph/
