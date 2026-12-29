@@ -8,8 +8,6 @@
       "args": [],
       "stopAtEntry": false,
       "externalConsole": true,
-      "cwd": "c:/Users/efeul/OneDrive/Desktop/Programming/Echostrate/RTMIDI",
-      "program": "c:/Users/efeul/OneDrive/Desktop/Programming/Echostrate/RTMIDI/build/Debug/outDebug",
       "MIMode": "gdb",
       "miDebuggerPath": "gdb",
       "setupCommands": [
